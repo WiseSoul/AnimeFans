@@ -1,0 +1,34 @@
+query HomeSections {
+  trending: Page(page: 1, perPage: 10) {
+    media(sort: TRENDING_DESC, type: ANIME, isAdult: false) {
+      id
+      title {
+        userPreferred
+        english
+        romaji
+      }
+      coverImage {
+        large
+      }
+      averageScore
+      genres
+      duration
+    }
+  }
+  popular: Page(page: 1, perPage: 10) {
+    media(sort: POPULARITY_DESC, type: ANIME, isAdult: false) {
+      id
+      title {
+        userPreferred
+        english
+        romaji
+      }
+      coverImage {
+        large
+      }
+      averageScore
+      genres
+      duration
+    }
+  }
+}
