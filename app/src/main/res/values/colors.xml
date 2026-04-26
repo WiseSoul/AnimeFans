@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#FF000000</color>
+    <color name="paper">#FFFFFFFF</color>
+    <color name="signal_red">#FFFF0000</color>
+    <color name="transparent">#00000000</color>
+    <color name="navy">#FF001F3F</color>
+    <color name="powder_blue">#FFE6F0FF</color>
+    <color name="canvas_gray">#FFF9F9F9</color>
+    <color name="tag_bg">#FFDBE3FF</color>
+    <color name="tag_text">#FF88A4FF</color>
+    <color name="rating_yellow">#FFFFC319</color>
+    <color name="muted_gray">#FF9C9C9C</color>
+    <color name="headline_blue">#FF110E47</color>
+    <color name="bottom_shadow">#142B2D67</color>
+    <color name="panel_bg">#FFF9F9FA</color>
+    <color name="stroke_soft">#FFE5E4EA</color>
+</resources>
